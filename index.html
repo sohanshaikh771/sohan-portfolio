@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sohan M. Dhobi — Computer Engineering Student &amp; Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Sohan M. Dhobi — Computer Engineering student at K.D. Polytechnic, Patan, Gujarat. Web developer building responsive websites and full-stack applications with React, Next.js, TypeScript, PHP, and MySQL."
+  />
+  <meta name="author" content="Sohan M. Dhobi" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Editorial Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sohan M. Dhobi home">
+        <span class="brand-mark" aria-hidden="true">SD</span>
+        <span class="brand-text">
+          <span class="brand-name">Sohan M. Dhobi</span>
+          <span class="brand-role">Web Developer</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="open-resume-btn">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="btn btn-primary btn-block" id="mobile-resume-btn">
+          View &amp; Download Resume
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Editorial Spread -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-row">
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Entry-Level Opportunities
+            </span>
+            <span class="location-tag">
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Gujarat, India
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Sohan M. Dhobi
+            <span class="hero-subtitle-serif">
+              Computer Engineering Student, <em>Web Developer</em> &amp; AI-Assisted Builder.
+            </span>
+          </h1>
+
+          <p class="hero-lead">
+            I design and build responsive websites and practical web applications using
+            <strong>HTML, CSS, JavaScript, React, Next.js, TypeScript, PHP, and MySQL</strong>—combining
+            hands-on engineering fundamentals with AI-assisted coding to solve problems and ship
+            thoughtful user experiences.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+
+            <a class="btn btn-secondary" href="assets/Sohan_Dhobi_Resume.pdf" download="Sohan_Dhobi_Resume.pdf">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+          </div>
+
+          <div class="hero-social-row" aria-label="Social links">
+            <a
+              class="social-chip"
+              href="https://github.com/sohanshaikh771"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              <span>github.com/sohanshaikh771</span>
+            </a>
+
+            <a
+              class="social-chip"
+              href="https://linkedin.com/in/gjcompsohan038"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+              <span>linkedin.com/in/gjcompsohan038</span>
+            </a>
+
+            <a class="social-chip" href="mailto:dhobimsohan@gmail.com">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>dhobimsohan@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-portrait-column reveal" aria-label="Profile card">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="assets/sohan-portrait.png"
+                alt="Portrait of Sohan M. Dhobi"
+                width="203"
+                height="212"
+              />
+            </div>
+            <div class="portrait-meta">
+              <div class="portrait-meta-row">
+                <span class="meta-label">Education</span>
+                <span class="meta-value">Diploma in Computer Engineering</span>
+              </div>
+              <div class="portrait-meta-row">
+                <span class="meta-label">Institution</span>
+                <span class="meta-value">K.D. Polytechnic, Patan (2024–2027)</span>
+              </div>
+              <div class="portrait-meta-row">
+                <span class="meta-label">Internship</span>
+                <span class="meta-value">BSNL Telecom / Networking (15 Days)</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Editorial Ledger Bar -->
+    <section class="ledger-strip" aria-label="Profile highlights">
+      <div class="container ledger-grid">
+        <div class="ledger-item">
+          <span class="ledger-num">01</span>
+          <div>
+            <p class="ledger-title">Frontend Craft</p>
+            <p class="ledger-sub">React, Next.js, TypeScript, Tailwind CSS</p>
+          </div>
+        </div>
+        <div class="ledger-item">
+          <span class="ledger-num">02</span>
+          <div>
+            <p class="ledger-title">Backend &amp; Data</p>
+            <p class="ledger-sub">PHP, MySQL, Prisma ORM, REST APIs</p>
+          </div>
+        </div>
+        <div class="ledger-item">
+          <span class="ledger-num">03</span>
+          <div>
+            <p class="ledger-title">Industry Exposure</p>
+            <p class="ledger-sub">BSNL Telecom &amp; Networking Intern</p>
+          </div>
+        </div>
+        <div class="ledger-item">
+          <span class="ledger-num">04</span>
+          <div>
+            <p class="ledger-title">Modern Workflow</p>
+            <p class="ledger-sub">AI-Assisted Coding &amp; Rapid Prototyping</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Career Objective -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / Profile</span>
+          <h2 class="section-title">About &amp; Career Objective</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <article class="editorial-card">
+              <h3 class="card-kicker">Professional Summary</h3>
+              <p class="prose">
+                I am a Computer Engineering student with hands-on experience in web development and
+                modern technologies. I have worked on responsive websites and web applications using
+                HTML, CSS, JavaScript, React, Next.js, TypeScript, PHP, and MySQL.
+              </p>
+              <p class="prose">
+                I use AI tools to support my coding, solve problems, and improve productivity. Eager
+                to learn new skills, gain practical experience, and contribute to a professional
+                team, I am seeking an entry-level opportunity where I can grow as a developer and
+                build a better future.
+              </p>
+            </article>
+
+            <blockquote class="objective-quote">
+              <span class="quote-label">Career Objective</span>
+              <p>
+                &ldquo;To start my career in the IT industry in an entry-level role where I can apply
+                my existing skills, gain real-world experience, and develop into a capable software
+                or web developer.&rdquo;
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="strengths-panel reveal">
+            <div class="editorial-card strengths-card">
+              <h3 class="card-kicker">Core Strengths</h3>
+              <ol class="strengths-list">
+                <li>
+                  <span class="strength-num">01</span>
+                  <div>
+                    <strong>Willingness to learn and improve</strong>
+                    <p>Continuously adopting modern web frameworks and engineering practices.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="strength-num">02</span>
+                  <div>
+                    <strong>Problem-solving and debugging</strong>
+                    <p>Breaking down layout, logic, and database issues methodically.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="strength-num">03</span>
+                  <div>
+                    <strong>Practical project development</strong>
+                    <p>Building functional concepts from database schemas to responsive UI.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="strength-num">04</span>
+                  <div>
+                    <strong>Comfortable using AI tools</strong>
+                    <p>Applying prompt engineering and AI-assisted coding for rapid prototyping.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="strength-num">05</span>
+                  <div>
+                    <strong>Adaptability and teamwork</strong>
+                    <p>Ready to collaborate and contribute reliably in a professional setting.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-index">02 / Capabilities</span>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter technical skills">
+            <button type="button" class="filter-tab is-active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button type="button" class="filter-tab" data-skill-filter="backend" role="tab" aria-selected="false">Backend</button>
+            <button type="button" class="filter-tab" data-skill-filter="tools" role="tab" aria-selected="false">Tools</button>
+            <button type="button" class="filter-tab" data-skill-filter="other" role="tab" aria-selected="false">AI &amp; Other</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-group editorial-card reveal" data-skill-category="frontend">
+            <div class="skill-group-head">
+              <span class="skill-badge">01</span>
+              <h3>Frontend</h3>
+            </div>
+            <p class="skill-summary">Crafting clean, responsive user interfaces and component-driven web apps.</p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Tailwind CSS</li>
+              <li>Responsive Design</li>
+              <li>UI/UX Implementation</li>
+            </ul>
+          </article>
+
+          <article class="skill-group editorial-card reveal" data-skill-category="backend">
+            <div class="skill-group-head">
+              <span class="skill-badge">02</span>
+              <h3>Backend</h3>
+            </div>
+            <p class="skill-summary">Structuring relational databases, server logic, CRUD workflows, and APIs.</p>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Prisma ORM</li>
+              <li>CRUD</li>
+              <li>REST API Integration</li>
+              <li>Authentication Systems</li>
+            </ul>
+          </article>
+
+          <article class="skill-group editorial-card reveal" data-skill-category="tools">
+            <div class="skill-group-head">
+              <span class="skill-badge">03</span>
+              <h3>Tools &amp; Platforms</h3>
+            </div>
+            <p class="skill-summary">Version control, local server environments, media delivery, and cloud hosting.</p>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>XAMPP</li>
+              <li>Vercel</li>
+              <li>Cloudinary</li>
+            </ul>
+          </article>
+
+          <article class="skill-group editorial-card reveal" data-skill-category="other">
+            <div class="skill-group-head">
+              <span class="skill-badge">04</span>
+              <h3>Other Skills</h3>
+            </div>
+            <p class="skill-summary">Accelerating ideation, debugging, and iteration with modern AI workflows.</p>
+            <ul class="tag-list">
+              <li>AI-Assisted Coding</li>
+              <li>Prompt Engineering</li>
+              <li>Debugging</li>
+              <li>Rapid Prototyping</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-index">03 / Work</span>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+          <p class="section-note">
+            Hands-on web applications and responsive site concepts built across frontend, backend, and UX workflows.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card editorial-card reveal">
+            <div class="project-top">
+              <span class="project-num">PROJECT 01</span>
+              <span class="project-domain">Web Application</span>
+            </div>
+            <h3 class="project-title">Digital Lab Manager</h3>
+            <p class="project-desc">
+              A web-based application designed to organize and manage laboratory-related information
+              with structured database records and local server testing.
+            </p>
+            <ul class="project-bullets">
+              <li>Developed a web-based project to manage laboratory-related information.</li>
+              <li>Used PHP and MySQL for backend functionality and data management.</li>
+              <li>Worked with XAMPP for local development and testing.</li>
+            </ul>
+            <ul class="tag-list tag-list-compact">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>XAMPP</li>
+              <li>CRUD</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-outline btn-sm project-detail-btn"
+                data-project="lab-manager"
+              >
+                Case Overview
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/sohanshaikh771"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card editorial-card reveal">
+            <div class="project-top">
+              <span class="project-num">PROJECT 02</span>
+              <span class="project-domain">Hospitality Concept</span>
+            </div>
+            <h3 class="project-title">Restaurant Website</h3>
+            <p class="project-desc">
+              A responsive hospitality website concept emphasizing intuitive navigation, menu clarity,
+              essential business details, and smooth cross-device viewing.
+            </p>
+            <ul class="project-bullets">
+              <li>Built a responsive website concept for a restaurant.</li>
+              <li>Focused on business information, menu details, and contact information.</li>
+              <li>Used AI tools to assist with development and improve the user experience.</li>
+            </ul>
+            <ul class="tag-list tag-list-compact">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Design</li>
+              <li>AI-Assisted UX</li>
+            </ul>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-outline btn-sm project-detail-btn"
+                data-project="restaurant-website"
+              >
+                Case Overview
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/sohanshaikh771"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card editorial-card reveal">
+            <div class="project-top">
+              <span class="project-num">PROJECT 03</span>
+              <span class="project-domain">E-Commerce Concept</span>
+            </div>
+            <h3 class="project-title">ALSayyedah &ndash; Modest Fashion Website</h3>
+            <p class="project-desc">
+              An e-commerce concept for a women&rsquo;s modest-fashion brand centered on editorial
+              product presentation and practical WhatsApp-based ordering flows.
+            </p>
+            <ul class="project-bullets">
+              <li>Worked on an e-commerce website concept for a women&rsquo;s modest-fashion brand.</li>
+              <li>Focused on product presentation, responsive design, and a premium shopping experience.</li>
+              <li>Explored product management and WhatsApp-based ordering workflows.</li>
+            </ul>
+            <ul class="tag-list tag-list-compact">
+              <li>E-Commerce UX</li>
+              <li>Responsive Design</li>
+              <li>Product Management</li>
+              <li>WhatsApp Ordering</li>
+            </ul>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-outline btn-sm project-detail-btn"
+                data-project="alsayyedah"
+              >
+                Case Overview
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/sohanshaikh771"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / Background</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <!-- Internship Experience -->
+          <article class="editorial-card timeline-card reveal">
+            <div class="timeline-badge-row">
+              <span class="pill-badge">Internship Experience</span>
+              <span class="timeline-duration">15 Days</span>
+            </div>
+            <h3 class="timeline-heading">BSNL (Bharat Sanchar Nigam Limited)</h3>
+            <p class="timeline-role">Telecom / Networking Intern</p>
+            <ul class="timeline-bullets">
+              <li>
+                Successfully completed a 15-day internship at BSNL in the field of
+                telecommunications and networking.
+              </li>
+              <li>
+                Gained practical exposure to telecom and networking concepts in a professional work
+                environment.
+              </li>
+              <li>
+                Developed an understanding of basic networking principles and telecommunications
+                infrastructure.
+              </li>
+              <li>Received an internship completion certificate from BSNL.</li>
+            </ul>
+            <div class="verified-note">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span>Internship Completion Certificate Awarded</span>
+            </div>
+          </article>
+
+          <!-- Education -->
+          <article class="editorial-card timeline-card reveal">
+            <div class="timeline-badge-row">
+              <span class="pill-badge pill-badge-teal">Education</span>
+              <span class="timeline-duration">2024 &ndash; 2027</span>
+            </div>
+            <h3 class="timeline-heading">Diploma in Computer Engineering</h3>
+            <p class="timeline-role">K.D. Polytechnic, Patan, Gujarat</p>
+            <p class="prose">
+              Currently pursuing a Diploma in Computer Engineering, building strong foundational
+              knowledge across programming, databases, computer networking, and modern web
+              application development.
+            </p>
+            <div class="edu-status-box">
+              <span class="edu-status-label">Status</span>
+              <span class="edu-status-value">Currently Pursuing (2024 &ndash; 2027)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 / Connect</span>
+          <h2 class="section-title">Get in Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="editorial-card contact-card">
+              <h3 class="card-kicker">Direct Details</h3>
+              <p class="prose">
+                Looking for a motivated Computer Engineering student or entry-level web developer?
+                Reach out via LinkedIn, GitHub, email, or the inquiry form.
+              </p>
+
+              <dl class="contact-list">
+                <div class="contact-item">
+                  <dt>Location</dt>
+                  <dd>Gujarat, India</dd>
+                </div>
+
+                <div class="contact-item">
+                  <dt>Email</dt>
+                  <dd class="contact-email-row">
+                    <a href="mailto:dhobimsohan@gmail.com" id="contact-email-link">
+                      dhobimsohan@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="dhobimsohan@gmail.com"
+                      aria-label="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </dd>
+                </div>
+
+                <div class="contact-item">
+                  <dt>LinkedIn</dt>
+                  <dd class="contact-email-row">
+                    <a
+                      href="https://linkedin.com/in/gjcompsohan038"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      linkedin.com/in/gjcompsohan038
+                    </a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="https://linkedin.com/in/gjcompsohan038"
+                      aria-label="Copy LinkedIn profile URL"
+                    >
+                      Copy
+                    </button>
+                  </dd>
+                </div>
+
+                <div class="contact-item">
+                  <dt>GitHub</dt>
+                  <dd class="contact-email-row">
+                    <a
+                      href="https://github.com/sohanshaikh771"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github.com/sohanshaikh771
+                    </a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="https://github.com/sohanshaikh771"
+                      aria-label="Copy GitHub profile URL"
+                    >
+                      Copy
+                    </button>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="copy-toast" id="copy-toast" role="status" aria-live="polite" hidden></div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="editorial-card contact-form" id="contact-form" novalidate>
+              <h3 class="card-kicker">Send a Message</h3>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="sender-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="sender-name"
+                    name="name"
+                    placeholder="e.g., Aarav Patel"
+                    required
+                    autocomplete="name"
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="sender-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="sender-email"
+                    name="email"
+                    placeholder="you@company.com"
+                    required
+                    autocomplete="email"
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="sender-subject">Subject</label>
+                <input
+                  type="text"
+                  id="sender-subject"
+                  name="subject"
+                  placeholder="Entry-Level Web Developer Opportunity / Project Inquiry"
+                  required
+                />
+                <span class="field-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Share details about the role, project, or collaboration..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <button type="reset" class="btn btn-ghost">Clear</button>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden>
+                <p class="form-feedback-title">Message Prepared</p>
+                <p class="form-feedback-text" id="form-feedback-text"></p>
+                <div class="form-feedback-actions">
+                  <a class="btn btn-secondary btn-sm" id="mailto-draft-link" href="#">
+                    Open in Email App
+                  </a>
+                  <button type="button" class="btn btn-outline btn-sm" id="copy-draft-btn">
+                    Copy Message Text
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Sohan M. Dhobi &middot; Gujarat, India
+      </p>
+      <div class="footer-links">
+        <a href="#top">Back to top &uarr;</a>
+        <a href="assets/Sohan_Dhobi_Resume.pdf" download="Sohan_Dhobi_Resume.pdf">Resume PDF</a>
+        <a href="https://github.com/sohanshaikh771" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/gjcompsohan038" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Overview Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="project-modal-title"
+    hidden
+  >
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="section-index" id="project-modal-kicker">Project Case Study</span>
+          <h3 class="modal-title" id="project-modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close modal">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="project-modal-body"></div>
+      <div class="modal-footer">
+        <a
+          class="btn btn-primary btn-sm"
+          href="https://github.com/sohanshaikh771"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit GitHub Profile
+        </a>
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="project-modal">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume View & Download Modal -->
+  <div
+    class="modal-backdrop"
+    id="resume-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resume-modal-title"
+    hidden
+  >
+    <div class="modal-panel modal-panel-wide">
+      <div class="modal-header">
+        <div>
+          <span class="section-index">Curriculum Vitae</span>
+          <h3 class="modal-title" id="resume-modal-title">Sohan M. Dhobi &mdash; Resume</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="resume-modal" aria-label="Close resume modal">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body resume-modal-body">
+        <div class="resume-sheet">
+          <div class="resume-sheet-header">
+            <div>
+              <h4>SOHAN M. DHOBI</h4>
+              <p>Computer Engineering Student | Web Developer | AI-Assisted Developer</p>
+              <p class="resume-sheet-links">
+                Gujarat, India &middot; dhobimsohan@gmail.com &middot; linkedin.com/in/gjcompsohan038 &middot; github.com/sohanshaikh771
+              </p>
+            </div>
+            <img
+              src="assets/sohan-portrait.png"
+              alt="Sohan M. Dhobi"
+              class="resume-sheet-photo"
+              width="82"
+              height="86"
+            />
+          </div>
+
+          <div class="resume-sheet-cols">
+            <div>
+              <h5>Professional Summary</h5>
+              <p>
+                Computer Engineering student with hands-on experience building responsive websites
+                and web applications using HTML, CSS, JavaScript, React, Next.js, TypeScript, PHP,
+                and MySQL, supported by AI tools for debugging and productivity.
+              </p>
+
+              <h5>Technical Skills</h5>
+              <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React, Next.js, TypeScript, Tailwind CSS, Responsive Design, UI/UX Implementation</p>
+              <p><strong>Backend:</strong> PHP, MySQL, Prisma ORM, CRUD, REST API Integration, Authentication Systems</p>
+              <p><strong>Tools:</strong> Git, GitHub, VS Code, XAMPP, Vercel, Cloudinary</p>
+              <p><strong>Other:</strong> AI-Assisted Coding, Prompt Engineering, Debugging, Rapid Prototyping</p>
+
+              <h5>Education</h5>
+              <p><strong>Diploma in Computer Engineering</strong><br />K.D. Polytechnic, Patan, Gujarat &middot; 2024 &ndash; 2027 (Currently Pursuing)</p>
+            </div>
+
+            <div>
+              <h5>Projects</h5>
+              <p><strong>Digital Lab Manager</strong> &mdash; Web-based lab information system using PHP, MySQL, and XAMPP.</p>
+              <p><strong>Restaurant Website</strong> &mdash; Responsive business, menu, and contact concept enhanced with AI tools.</p>
+              <p><strong>ALSayyedah &ndash; Modest Fashion Website</strong> &mdash; Responsive women&rsquo;s modest-fashion e-commerce concept exploring product management and WhatsApp ordering.</p>
+
+              <h5>Internship Experience</h5>
+              <p><strong>BSNL (Bharat Sanchar Nigam Limited)</strong> &mdash; Telecom / Networking Intern (15 Days). Gained practical telecom/networking exposure and earned completion certificate.</p>
+
+              <h5>Strengths</h5>
+              <p>Willingness to learn &middot; Problem-solving &amp; debugging &middot; Practical project development &middot; AI tools &middot; Adaptability &amp; teamwork</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a
+          class="btn btn-primary btn-sm"
+          href="assets/Sohan_Dhobi_Resume.pdf"
+          download="Sohan_Dhobi_Resume.pdf"
+        >
+          Download Original PDF
+        </a>
+        <button type="button" class="btn btn-secondary btn-sm" id="print-portfolio-btn">
+          Print Page
+        </button>
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="resume-modal">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
